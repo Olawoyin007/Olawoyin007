@@ -17,3 +17,15 @@ I run AI on local hardware and measure what it really costs: memory, speed, and 
 - A nightly eval pipeline that tests every model change before I trust it.
 - Open-source contributions.
 - Writing it up at simplylocalai.com.
+
+## 🛠️ What I build
+
+| project | what it is |
+|---|---|
+| [empathySync](https://github.com/Olawoyin007/empathySync) | help that knows when to stop |
+| [intentKeeper](https://github.com/Olawoyin007/intentKeeper) | labels social media posts by the manipulation patterns they use. runs locally via Ollama, no cloud |
+| [simplylocalai.com](https://simplylocalai.com) | where I write up what I measure on local hardware |
+
+## 🤝 Open source
+
+I contribute to [Apache Flink Agents](https://github.com/apache/flink-agents), [Apache Fluss](https://github.com/apache/fluss) and [llmfit](https://github.com/AlexsJones/llmfit).
