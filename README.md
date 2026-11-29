@@ -8,15 +8,15 @@
 
 </div>
 
-## 👋 About Me
+## About Me
 
 I run AI on local hardware and measure what it really costs: memory, speed, and answers that shift when one setting changes. 
 
-### 🔭 Current focus
+### Current focus
 - Measuring local models on two very different machines: a 128 GB unified-memory box and a desktop with a 12 GB consumer card.
 - A nightly eval pipeline that tests every model change before I trust it.
 
-## 🛠️ What I build
+## What I build
 
 | project | what it is |
 |---|---|
@@ -24,6 +24,6 @@ I run AI on local hardware and measure what it really costs: memory, speed, and 
 | [intentKeeper](https://github.com/Olawoyin007/intentKeeper) | labels social media posts by the manipulation patterns they use. runs locally via Ollama|
 | [simplylocalai.com](https://simplylocalai.com) | where I write up what I measure, experiment and build on local hardware |
 
-## 🤝 Open source
+## Open source
 
 I contribute to [Apache Flink Agents](https://github.com/apache/flink-agents), [Apache Fluss](https://github.com/apache/fluss) and [llmfit](https://github.com/AlexsJones/llmfit).
