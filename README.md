@@ -24,6 +24,9 @@ I run AI on local hardware I own and measure what it really costs: memory, speed
 | [intentKeeper](https://github.com/Olawoyin007/intentKeeper) | labels social media posts by the manipulation patterns they use. runs locally via Ollama|
 | [simplylocalai.com](https://simplylocalai.com) | where I write up what I measure, experiment and build on local hardware |
 
-## Open source
+## Open source contributions
 
-I contribute to [Apache Flink Agents](https://github.com/apache/flink-agents), [Apache Fluss](https://github.com/apache/fluss) and [llmfit](https://github.com/AlexsJones/llmfit).
+- [Apache Flink Agents](https://github.com/apache/flink-agents)
+- [Apache Fluss](https://github.com/apache/fluss)
+- [inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai)
+- [llmfit](https://github.com/AlexsJones/llmfit)
