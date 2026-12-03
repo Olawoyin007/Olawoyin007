@@ -8,25 +8,46 @@
 
 </div>
 
-## About Me
+## About me
 
-I run AI on local hardware I own and measure what it really costs: memory, speed, and answers that shift when one setting changes. 
+I run models on hardware I own and measure memory, speed, and whether the same weights
+give the same answer on two machines.
 
-### Current focus
-- Measuring local models on two very different machines: a 128 GB unified-memory box and a desktop with a 12 GB consumer card.
-- A nightly eval pipeline that tests every model change before I trust it.
+I am a specialist data engineer at an NHS Trust. I own the Airflow platform its pipelines
+run on. Five years in data engineering, three of them in regulated healthcare.
+
+## Current focus
+
+**Does the same model give the same answer on two different machines?** A 128 GB
+unified-memory GB10 and a desktop with a 12 GB consumer card. Same weights, matched Ollama
+and driver versions, temperature 0, seed 42.
+
+On 490 prompts, `llama3.1:8b` returned a different answer on 300 of them, 61%.
+`qwen2.5:14b-instruct-q4_K_M` on 407, 83%. Both were stable when rerun on the same
+machine, so the split is the hardware path, not sampling. Whether a changed answer changes
+the eval verdict is the next run.
+
+A nightly pipeline runs those 490 prompts past a pinned judge before I trust a model change.
 
 ## What I build
 
 | project | what it is |
 |---|---|
-| [empathySync](https://github.com/Olawoyin007/empathySync) | help that knows when to stop |
-| [intentKeeper](https://github.com/Olawoyin007/intentKeeper) | labels social media posts by the manipulation patterns they use. runs locally via Ollama|
-| [simplylocalai.com](https://simplylocalai.com) | where I write up what I measure, experiment and build on local hardware |
+| [empathySync](https://github.com/Olawoyin007/empathySync) | local assistant that restrains replies on sensitive topics. Against a no-pipeline control, restraint moved from 0.384 to 0.720 and ordinary helpfulness from 94.9% to 85.6% |
+| [intentKeeper](https://github.com/Olawoyin007/intentKeeper) | local labels for manipulation patterns in posts, not the topic. 96% on a 105-example set with `llama3.1:8b`. The set does not cover jokes, sarcasm, or banter |
+| [simplylocalai.com](https://simplylocalai.com/) | notes on what I measure on local hardware |
 
-## Open source contributions
+## Open source
 
-- [Apache Flink Agents](https://github.com/apache/flink-agents)
-- [Apache Fluss](https://github.com/apache/fluss)
-- [inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai)
-- [llmfit](https://github.com/AlexsJones/llmfit)
+- **inspect_ai**: `sample_shuffle=0` was dropped by `eval()` and kept by `eval_retry()`, so a retry scored a different sample ([#6388](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6388))
+- **llmfit**: RamaLama detection when no server is running ([#700](https://github.com/AlexsJones/llmfit/pull/700), [#744](https://github.com/AlexsJones/llmfit/pull/744)); duplicate Dozen D3D12 GPU entry ([#1305](https://github.com/AlexsJones/llmfit/pull/1305))
+- **flink-agents**: relative `file:` URLs on classpath skills ([#1033](https://github.com/apache/flink-agents/pull/1033))
+- **fluss**: `SnapshotId` in snapshot metadata ([#3642](https://github.com/apache/fluss/pull/3642))
+
+[More on my pull requests.](https://github.com/search?q=is%3Apr+author%3AOlawoyin007&type=pullrequests)
+
+## Talks
+
+- **Airflow in secure, regulated environments** - [Airflow Summit 2025, Seattle](https://airflowsummit.org/speakers/oluwafemi-olawoyin/)
+- **Restraint as architecture: ethics in the code** - AISB Convention 2026, University of Sussex
+- **AI plumbing: orchestrating local LLMs with Airflow** - [Community Over Code Europe 2026, Glasgow](https://www.youtube.com/watch?v=d2K-4Kr-a24)
