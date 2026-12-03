@@ -37,7 +37,7 @@ A nightly pipeline runs those 490 prompts past a pinned judge before I trust a m
 | [intentKeeper](https://github.com/Olawoyin007/intentKeeper) | local labels for manipulation patterns in posts, not the topic. 96% on a 105-example set with `llama3.1:8b`. The set does not cover jokes, sarcasm, or banter |
 | [simplylocalai.com](https://simplylocalai.com/) | notes on what I measure on local hardware |
 
-## Open source
+## Open source contributions
 
 - **inspect_ai**: `sample_shuffle=0` was dropped by `eval()` and kept by `eval_retry()`, so a retry scored a different sample ([#6388](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6388))
 - **llmfit**: RamaLama detection when no server is running ([#700](https://github.com/AlexsJones/llmfit/pull/700), [#744](https://github.com/AlexsJones/llmfit/pull/744)); duplicate Dozen D3D12 GPU entry ([#1305](https://github.com/AlexsJones/llmfit/pull/1305))
