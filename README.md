@@ -13,8 +13,7 @@
 I run models on hardware I own and measure memory, speed, and whether the same weights
 give the same answer on two machines.
 
-I am a specialist data engineer at an NHS Trust. I own the Airflow platform its pipelines
-run on. Five years in data engineering, three of them in regulated healthcare.
+Five years in data engineering(production), three of them in regulated healthcare.
 
 ## Current focus
 
