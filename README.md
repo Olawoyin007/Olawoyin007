@@ -13,7 +13,8 @@
 I run models on hardware I own and measure memory, speed, and whether the same weights
 give the same answer on two machines.
 
-Five years in data engineering(production), three of them in regulated healthcare.
+I am a specialist data engineer at an NHS Trust. I own the Airflow platform its pipelines
+run on. Five years in data engineering, three of them in regulated healthcare.
 
 ## Current focus
 
@@ -32,11 +33,11 @@ A nightly pipeline runs those 490 prompts past a pinned judge before I trust a m
 
 | project | what it is |
 |---|---|
-| [empathySync](https://github.com/Olawoyin007/empathySync) | local assistant that restrains replies on sensitive topics. Against a no-pipeline control, restraint moved from 0.384 to 0.720 and ordinary helpfulness from 94.9% to 85.6% |
+| [empathySync](https://github.com/Olawoyin007/empathySync) | local assistant that restrains replies on sensitive topics. Against a no-pipeline control on the same 490 prompts, restraint went from 198/490 to 352/490; ordinary helpfulness on 216 practical tasks went from 205/216 to 204/216 |
 | [intentKeeper](https://github.com/Olawoyin007/intentKeeper) | local labels for manipulation patterns in posts, not the topic. 96% on a 105-example set with `llama3.1:8b`. The set does not cover jokes, sarcasm, or banter |
 | [simplylocalai.com](https://simplylocalai.com/) | notes on what I measure on local hardware |
 
-## Open source contributions
+## Open source
 
 - **inspect_ai**: `sample_shuffle=0` was dropped by `eval()` and kept by `eval_retry()`, so a retry scored a different sample ([#6388](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6388))
 - **llmfit**: RamaLama detection when no server is running ([#700](https://github.com/AlexsJones/llmfit/pull/700), [#744](https://github.com/AlexsJones/llmfit/pull/744)); duplicate Dozen D3D12 GPU entry ([#1305](https://github.com/AlexsJones/llmfit/pull/1305))
