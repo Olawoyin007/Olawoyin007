@@ -27,7 +27,7 @@ On 490 prompts, `llama3.1:8b` returned a different answer on 300 of them, 61%.
 machine, so the split is the hardware path, not sampling. Whether a changed answer changes
 the eval verdict is the next run.
 
-A nightly pipeline runs those 490 prompts past a pinned judge before I trust a model change.
+A nightly pipeline(evals) runs those 490 prompts past a pinned judge before I trust a model change.
 
 ## What I build
 
