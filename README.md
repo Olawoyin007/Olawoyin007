@@ -13,7 +13,7 @@
 I run models on hardware I own and measure memory, speed, and whether the same weights
 give the same answer on two machines.
 
-Five years in data engineering, three of them in regulated healthcare.
+Production data platforms across retail, education and healthcare.
 
 ## Current focus
 
